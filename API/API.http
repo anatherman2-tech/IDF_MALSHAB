@@ -4,3 +4,350 @@ GET {{API_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{API_HostAddress}}/api/values/SelectAllCities
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteCity
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertCity
+Content-Type: application/json
+
+{
+  //Cities
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateCity
+Content-Type: application/json
+
+{
+  //Cities
+}
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertCity
+Content-Type: application/json
+
+{
+  //Cities
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllSubjectsTypes
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteSubjectsType
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertSubjectsType
+Content-Type: application/json
+
+{
+  //SubjectsType
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateSubjectsType
+Content-Type: application/json
+
+{
+  //SubjectsType
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllRecordsTypes
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteRecordsType
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertRecordsType
+Content-Type: application/json
+
+{
+  //RecordsType
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateRecordsType
+Content-Type: application/json
+
+{
+  //RecordsType
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllStatusTypes
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteStatusType
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertStatusType
+Content-Type: application/json
+
+{
+  //StatusType
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateStatusType
+Content-Type: application/json
+
+{
+  //StatusType
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllArmyTasksTypes
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteArmyTasksType
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertArmyTasksType
+Content-Type: application/json
+
+{
+  //ArmyTasksType
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateArmyTasksType
+Content-Type: application/json
+
+{
+  //ArmyTasksType
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllPersons
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeletePerson
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertPerson
+Content-Type: application/json
+
+{
+  //Person
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdatePerson
+Content-Type: application/json
+
+{
+  //Person
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllMalshab
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteMalshab
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertMalshab
+Content-Type: application/json
+
+{
+  //Malshab
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateMalshab
+Content-Type: application/json
+
+{
+  //Malshab
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllArmyPersons
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteArmyPerson
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertArmyPerson
+Content-Type: application/json
+
+{
+  //ArmyPerson
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateArmyPerson
+Content-Type: application/json
+
+{
+  //ArmyPerson
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllParents
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteParent
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertParent
+Content-Type: application/json
+
+{
+  //Parent
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateParent
+Content-Type: application/json
+
+{
+  //Parent
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllGradesForArmyTasks
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteGradeForArmyTask
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertGradeForArmyTask
+Content-Type: application/json
+
+{
+  //GradesForArmyTasks
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateGradeForArmyTask
+Content-Type: application/json
+
+{
+  //GradesForArmyTasks
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllRecordsForMalshab
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteRecordForMalshab
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertRecordForMalshab
+Content-Type: application/json
+
+{
+  //RecordsForMalshab
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateRecordForMalshab
+Content-Type: application/json
+
+{
+  //RecordsForMalshab
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllSubjectsForMalshab
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteSubjectForMalshab
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertSubjectForMalshab
+Content-Type: application/json
+
+{
+  //SubjectsForMalshab
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateSubjectForMalshab
+Content-Type: application/json
+
+{
+  //SubjectsForMalshab
+}
+
+###
+
+GET {{API_HostAddress}}/api/values/SelectAllParentsForMalshab
+
+###
+
+DELETE {{API_HostAddress}}/api/values/DeleteParentForMalshab
+
+###
+
+POST {{API_HostAddress}}/api/values/InsertParentForMalshab
+Content-Type: application/json
+
+{
+  //ParentForMalshab
+}
+
+###
+
+PUT {{API_HostAddress}}/api/values/UpdateParentForMalshab
+Content-Type: application/json
+
+{
+  //ParentForMalshab
+}
+
+###
